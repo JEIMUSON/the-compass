@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "what": "Past-only tallies of three order-flow patterns on the merged 5-venue feed. Not a prediction.",
- "generated_at": "2026-12-01T15:50:16.109Z",
+ "generated_at": "2026-12-03T15:49:19.696Z",
  "window": 100,
  "rule": "'continued' = mid moved in the pattern's implied direction by more than the spread at the event, at +15s / +60s; 'against' = moved the other way by more than the spread; 'neutral' = moved less than the spread. decisive = continued + against. rate = continued / decisive (neutral excluded). Window = the most recent outcomes back to the 100th decisive one; n = decisive + neutral in that window. void outcomes (feed gap / venue set changed) are skipped.",
  "display": "show 'continued X of the last D moves' (D = decisive) only when decisive>=100 and rate outside 0.45-0.55 (field 'show'); never draw a projected price.",
@@ -12,84 +12,84 @@
  },
  "patterns": {
   "eaten_wall": {
-   "total_logged": 727,
+   "total_logged": 735,
    "all": {
     "15s": {
-     "n": 119,
+     "n": 120,
      "decisive": 100,
-     "continued_up": 21,
-     "continued_down": 34,
-     "continued": 55,
-     "against": 45,
-     "neutral": 19,
-     "rate": 0.55,
-     "show": false,
-     "label": "continued 55 of the last 100 moves (up 21 · down 34)"
+     "continued_up": 18,
+     "continued_down": 38,
+     "continued": 56,
+     "against": 44,
+     "neutral": 20,
+     "rate": 0.56,
+     "show": true,
+     "label": "continued 56 of the last 100 moves (up 18 · down 38)"
     },
     "60s": {
-     "n": 113,
+     "n": 114,
      "decisive": 100,
-     "continued_up": 31,
+     "continued_up": 30,
      "continued_down": 34,
-     "continued": 65,
-     "against": 35,
-     "neutral": 13,
-     "rate": 0.65,
+     "continued": 64,
+     "against": 36,
+     "neutral": 14,
+     "rate": 0.64,
      "show": true,
-     "label": "continued 65 of the last 100 moves (up 31 · down 34)"
+     "label": "continued 64 of the last 100 moves (up 30 · down 34)"
     }
    },
    "coins": {
     "BTC": {
      "15s": {
-      "n": 61,
-      "decisive": 60,
+      "n": 63,
+      "decisive": 62,
       "continued_up": 9,
-      "continued_down": 21,
-      "continued": 30,
+      "continued_down": 23,
+      "continued": 32,
       "against": 30,
       "neutral": 1,
-      "rate": 0.5,
+      "rate": 0.516,
       "show": false,
-      "label": "continued 30 of the last 60 moves (up 9 · down 21)"
+      "label": "continued 32 of the last 62 moves (up 9 · down 23)"
      },
      "60s": {
-      "n": 61,
-      "decisive": 60,
+      "n": 63,
+      "decisive": 62,
       "continued_up": 14,
       "continued_down": 23,
       "continued": 37,
-      "against": 23,
+      "against": 25,
       "neutral": 1,
-      "rate": 0.617,
+      "rate": 0.597,
       "show": false,
-      "label": "continued 37 of the last 60 moves (up 14 · down 23)"
+      "label": "continued 37 of the last 62 moves (up 14 · down 23)"
      }
     },
     "ETH": {
      "15s": {
-      "n": 62,
-      "decisive": 58,
+      "n": 63,
+      "decisive": 59,
       "continued_up": 8,
-      "continued_down": 18,
-      "continued": 26,
+      "continued_down": 19,
+      "continued": 27,
       "against": 32,
       "neutral": 4,
-      "rate": 0.448,
+      "rate": 0.458,
       "show": false,
-      "label": "continued 26 of the last 58 moves (up 8 · down 18)"
+      "label": "continued 27 of the last 59 moves (up 8 · down 19)"
      },
      "60s": {
-      "n": 62,
-      "decisive": 60,
+      "n": 63,
+      "decisive": 61,
       "continued_up": 8,
-      "continued_down": 20,
-      "continued": 28,
+      "continued_down": 21,
+      "continued": 29,
       "against": 32,
       "neutral": 2,
-      "rate": 0.467,
+      "rate": 0.475,
       "show": false,
-      "label": "continued 28 of the last 60 moves (up 8 · down 20)"
+      "label": "continued 29 of the last 61 moves (up 8 · down 21)"
      }
     },
     "XRP": {
@@ -120,25 +120,25 @@
     },
     "SOL": {
      "15s": {
-      "n": 40,
-      "decisive": 37,
+      "n": 41,
+      "decisive": 38,
       "continued_up": 5,
-      "continued_down": 15,
-      "continued": 20,
+      "continued_down": 16,
+      "continued": 21,
       "against": 17,
       "neutral": 3,
-      "rate": 0.541,
+      "rate": 0.553,
       "show": false,
-      "label": "continued 20 of the last 37 moves (up 5 · down 15)"
+      "label": "continued 21 of the last 38 moves (up 5 · down 16)"
      },
      "60s": {
-      "n": 40,
+      "n": 41,
       "decisive": 38,
       "continued_up": 6,
       "continued_down": 18,
       "continued": 24,
       "against": 14,
-      "neutral": 2,
+      "neutral": 3,
       "rate": 0.632,
       "show": false,
       "label": "continued 24 of the last 38 moves (up 6 · down 18)"
@@ -198,54 +198,54 @@
     },
     "LINK": {
      "15s": {
-      "n": 112,
-      "decisive": 81,
+      "n": 113,
+      "decisive": 82,
       "continued_up": 23,
       "continued_down": 25,
       "continued": 48,
-      "against": 33,
+      "against": 34,
       "neutral": 31,
-      "rate": 0.593,
+      "rate": 0.585,
       "show": false,
-      "label": "continued 48 of the last 81 moves (up 23 · down 25)"
+      "label": "continued 48 of the last 82 moves (up 23 · down 25)"
      },
      "60s": {
-      "n": 112,
-      "decisive": 97,
+      "n": 113,
+      "decisive": 98,
       "continued_up": 31,
       "continued_down": 25,
       "continued": 56,
-      "against": 41,
+      "against": 42,
       "neutral": 15,
-      "rate": 0.577,
+      "rate": 0.571,
       "show": false,
-      "label": "continued 56 of the last 97 moves (up 31 · down 25)"
+      "label": "continued 56 of the last 98 moves (up 31 · down 25)"
      }
     },
     "LTC": {
      "15s": {
-      "n": 77,
+      "n": 78,
       "decisive": 57,
       "continued_up": 14,
       "continued_down": 14,
       "continued": 28,
       "against": 29,
-      "neutral": 20,
+      "neutral": 21,
       "rate": 0.491,
       "show": false,
       "label": "continued 28 of the last 57 moves (up 14 · down 14)"
      },
      "60s": {
-      "n": 78,
-      "decisive": 69,
-      "continued_up": 16,
+      "n": 79,
+      "decisive": 70,
+      "continued_up": 17,
       "continued_down": 22,
-      "continued": 38,
+      "continued": 39,
       "against": 31,
       "neutral": 9,
-      "rate": 0.551,
+      "rate": 0.557,
       "show": false,
-      "label": "continued 38 of the last 69 moves (up 16 · down 22)"
+      "label": "continued 39 of the last 70 moves (up 17 · down 22)"
      }
     },
     "AVAX": {
@@ -276,58 +276,58 @@
     },
     "XLM": {
      "15s": {
-      "n": 62,
-      "decisive": 49,
-      "continued_up": 18,
-      "continued_down": 17,
-      "continued": 35,
-      "against": 14,
-      "neutral": 13,
-      "rate": 0.714,
-      "show": false,
-      "label": "continued 35 of the last 49 moves (up 18 · down 17)"
-     },
-     "60s": {
-      "n": 62,
+      "n": 64,
       "decisive": 51,
-      "continued_up": 22,
-      "continued_down": 15,
+      "continued_up": 19,
+      "continued_down": 18,
       "continued": 37,
       "against": 14,
-      "neutral": 11,
+      "neutral": 13,
       "rate": 0.725,
       "show": false,
-      "label": "continued 37 of the last 51 moves (up 22 · down 15)"
+      "label": "continued 37 of the last 51 moves (up 19 · down 18)"
+     },
+     "60s": {
+      "n": 64,
+      "decisive": 53,
+      "continued_up": 23,
+      "continued_down": 16,
+      "continued": 39,
+      "against": 14,
+      "neutral": 11,
+      "rate": 0.736,
+      "show": false,
+      "label": "continued 39 of the last 53 moves (up 23 · down 16)"
      }
     }
    }
   },
   "aggressor_burst": {
-   "total_logged": 1788,
+   "total_logged": 1802,
    "all": {
     "15s": {
-     "n": 115,
+     "n": 116,
      "decisive": 100,
-     "continued_up": 23,
-     "continued_down": 38,
-     "continued": 61,
-     "against": 39,
-     "neutral": 15,
-     "rate": 0.61,
+     "continued_up": 25,
+     "continued_down": 35,
+     "continued": 60,
+     "against": 40,
+     "neutral": 16,
+     "rate": 0.6,
      "show": true,
-     "label": "continued 61 of the last 100 moves (up 23 · down 38)"
+     "label": "continued 60 of the last 100 moves (up 25 · down 35)"
     },
     "60s": {
-     "n": 114,
+     "n": 116,
      "decisive": 100,
      "continued_up": 34,
-     "continued_down": 32,
-     "continued": 66,
-     "against": 34,
-     "neutral": 14,
-     "rate": 0.66,
+     "continued_down": 27,
+     "continued": 61,
+     "against": 39,
+     "neutral": 16,
+     "rate": 0.61,
      "show": true,
-     "label": "continued 66 of the last 100 moves (up 34 · down 32)"
+     "label": "continued 61 of the last 100 moves (up 34 · down 27)"
     }
    },
    "coins": {
@@ -335,26 +335,26 @@
      "15s": {
       "n": 103,
       "decisive": 100,
-      "continued_up": 25,
-      "continued_down": 33,
-      "continued": 58,
-      "against": 42,
+      "continued_up": 24,
+      "continued_down": 35,
+      "continued": 59,
+      "against": 41,
       "neutral": 3,
-      "rate": 0.58,
+      "rate": 0.59,
       "show": true,
-      "label": "continued 58 of the last 100 moves (up 25 · down 33)"
+      "label": "continued 59 of the last 100 moves (up 24 · down 35)"
      },
      "60s": {
-      "n": 103,
+      "n": 102,
       "decisive": 100,
-      "continued_up": 24,
+      "continued_up": 22,
       "continued_down": 34,
-      "continued": 58,
-      "against": 42,
-      "neutral": 3,
-      "rate": 0.58,
+      "continued": 56,
+      "against": 44,
+      "neutral": 2,
+      "rate": 0.56,
       "show": true,
-      "label": "continued 58 of the last 100 moves (up 24 · down 34)"
+      "label": "continued 56 of the last 100 moves (up 22 · down 34)"
      }
     },
     "ETH": {
@@ -362,65 +362,65 @@
       "n": 105,
       "decisive": 100,
       "continued_up": 21,
-      "continued_down": 36,
-      "continued": 57,
-      "against": 43,
+      "continued_down": 38,
+      "continued": 59,
+      "against": 41,
       "neutral": 5,
-      "rate": 0.57,
+      "rate": 0.59,
       "show": true,
-      "label": "continued 57 of the last 100 moves (up 21 · down 36)"
+      "label": "continued 59 of the last 100 moves (up 21 · down 38)"
      },
      "60s": {
       "n": 107,
       "decisive": 100,
       "continued_up": 22,
-      "continued_down": 38,
-      "continued": 60,
-      "against": 40,
+      "continued_down": 39,
+      "continued": 61,
+      "against": 39,
       "neutral": 7,
-      "rate": 0.6,
+      "rate": 0.61,
       "show": true,
-      "label": "continued 60 of the last 100 moves (up 22 · down 38)"
+      "label": "continued 61 of the last 100 moves (up 22 · down 39)"
      }
     },
     "XRP": {
      "15s": {
       "n": 116,
       "decisive": 100,
-      "continued_up": 25,
+      "continued_up": 26,
       "continued_down": 32,
-      "continued": 57,
-      "against": 43,
+      "continued": 58,
+      "against": 42,
       "neutral": 16,
-      "rate": 0.57,
+      "rate": 0.58,
       "show": true,
-      "label": "continued 57 of the last 100 moves (up 25 · down 32)"
+      "label": "continued 58 of the last 100 moves (up 26 · down 32)"
      },
      "60s": {
       "n": 114,
       "decisive": 100,
-      "continued_up": 27,
-      "continued_down": 25,
+      "continued_up": 28,
+      "continued_down": 24,
       "continued": 52,
       "against": 48,
       "neutral": 14,
       "rate": 0.52,
       "show": false,
-      "label": "continued 52 of the last 100 moves (up 27 · down 25)"
+      "label": "continued 52 of the last 100 moves (up 28 · down 24)"
      }
     },
     "SOL": {
      "15s": {
       "n": 113,
       "decisive": 100,
-      "continued_up": 26,
+      "continued_up": 27,
       "continued_down": 37,
-      "continued": 63,
-      "against": 37,
+      "continued": 64,
+      "against": 36,
       "neutral": 13,
-      "rate": 0.63,
+      "rate": 0.64,
       "show": true,
-      "label": "continued 63 of the last 100 moves (up 26 · down 37)"
+      "label": "continued 64 of the last 100 moves (up 27 · down 37)"
      },
      "60s": {
       "n": 110,
@@ -489,28 +489,28 @@
     },
     "LINK": {
      "15s": {
-      "n": 121,
-      "decisive": 95,
+      "n": 123,
+      "decisive": 96,
       "continued_up": 23,
       "continued_down": 35,
       "continued": 58,
-      "against": 37,
-      "neutral": 26,
-      "rate": 0.611,
+      "against": 38,
+      "neutral": 27,
+      "rate": 0.604,
       "show": false,
-      "label": "continued 58 of the last 95 moves (up 23 · down 35)"
+      "label": "continued 58 of the last 96 moves (up 23 · down 35)"
      },
      "60s": {
       "n": 121,
       "decisive": 100,
-      "continued_up": 27,
+      "continued_up": 26,
       "continued_down": 29,
-      "continued": 56,
-      "against": 44,
+      "continued": 55,
+      "against": 45,
       "neutral": 21,
-      "rate": 0.56,
-      "show": true,
-      "label": "continued 56 of the last 100 moves (up 27 · down 29)"
+      "rate": 0.55,
+      "show": false,
+      "label": "continued 55 of the last 100 moves (up 26 · down 29)"
      }
     },
     "LTC": {
@@ -567,58 +567,58 @@
     },
     "XLM": {
      "15s": {
-      "n": 45,
-      "decisive": 35,
+      "n": 46,
+      "decisive": 36,
       "continued_up": 11,
       "continued_down": 13,
       "continued": 24,
-      "against": 11,
+      "against": 12,
       "neutral": 10,
-      "rate": 0.686,
+      "rate": 0.667,
       "show": false,
-      "label": "continued 24 of the last 35 moves (up 11 · down 13)"
+      "label": "continued 24 of the last 36 moves (up 11 · down 13)"
      },
      "60s": {
-      "n": 45,
-      "decisive": 37,
+      "n": 46,
+      "decisive": 38,
       "continued_up": 14,
       "continued_down": 14,
       "continued": 28,
-      "against": 9,
+      "against": 10,
       "neutral": 8,
-      "rate": 0.757,
+      "rate": 0.737,
       "show": false,
-      "label": "continued 28 of the last 37 moves (up 14 · down 14)"
+      "label": "continued 28 of the last 38 moves (up 14 · down 14)"
      }
     }
    }
   },
   "repeat_pull": {
-   "total_logged": 4750,
+   "total_logged": 4756,
    "all": {
     "15s": {
-     "n": 116,
+     "n": 114,
      "decisive": 100,
-     "continued_up": 30,
-     "continued_down": 13,
-     "continued": 43,
-     "against": 57,
-     "neutral": 16,
-     "rate": 0.43,
+     "continued_up": 27,
+     "continued_down": 15,
+     "continued": 42,
+     "against": 58,
+     "neutral": 14,
+     "rate": 0.42,
      "show": true,
-     "label": "continued 43 of the last 100 moves (up 30 · down 13)"
+     "label": "continued 42 of the last 100 moves (up 27 · down 15)"
     },
     "60s": {
-     "n": 105,
+     "n": 104,
      "decisive": 100,
-     "continued_up": 34,
-     "continued_down": 11,
+     "continued_up": 33,
+     "continued_down": 12,
      "continued": 45,
      "against": 55,
-     "neutral": 5,
+     "neutral": 4,
      "rate": 0.45,
      "show": false,
-     "label": "continued 45 of the last 100 moves (up 34 · down 11)"
+     "label": "continued 45 of the last 100 moves (up 33 · down 12)"
     }
    },
    "coins": {
@@ -653,25 +653,25 @@
       "n": 102,
       "decisive": 100,
       "continued_up": 34,
-      "continued_down": 16,
-      "continued": 50,
-      "against": 50,
+      "continued_down": 18,
+      "continued": 52,
+      "against": 48,
       "neutral": 2,
-      "rate": 0.5,
+      "rate": 0.52,
       "show": false,
-      "label": "continued 50 of the last 100 moves (up 34 · down 16)"
+      "label": "continued 52 of the last 100 moves (up 34 · down 18)"
      },
      "60s": {
       "n": 101,
       "decisive": 100,
-      "continued_up": 32,
+      "continued_up": 33,
       "continued_down": 11,
-      "continued": 43,
-      "against": 57,
+      "continued": 44,
+      "against": 56,
       "neutral": 1,
-      "rate": 0.43,
+      "rate": 0.44,
       "show": true,
-      "label": "continued 43 of the last 100 moves (up 32 · down 11)"
+      "label": "continued 44 of the last 100 moves (up 33 · down 11)"
      }
     },
     "XRP": {
@@ -691,13 +691,13 @@
       "n": 109,
       "decisive": 100,
       "continued_up": 31,
-      "continued_down": 19,
-      "continued": 50,
-      "against": 50,
+      "continued_down": 17,
+      "continued": 48,
+      "against": 52,
       "neutral": 9,
-      "rate": 0.5,
+      "rate": 0.48,
       "show": false,
-      "label": "continued 50 of the last 100 moves (up 31 · down 19)"
+      "label": "continued 48 of the last 100 moves (up 31 · down 17)"
      }
     },
     "SOL": {
